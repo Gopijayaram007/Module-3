@@ -27,4 +27,4 @@ print("The sum of all elements in the list is:", total)
 <img width="607" height="93" alt="image" src="https://github.com/user-attachments/assets/f54032a5-6a90-4dbc-abd4-b82f4b8d3672" />
 
 ## Result
-The Python program that calculates the sum of all elements in a list is executed succesfully.
+The Python program that calculates the sum of all elements in a list is executed succesfully
